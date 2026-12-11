@@ -1,0 +1,20 @@
+[package]
+name = "umkm-martabak-nusantara"
+version = "1.0.0"
+description = "UMKM Martabak Nusantara — Aplikasi Kasir (POS), Manajemen Operasional & Laporan Keuangan Harian"
+authors = ["UMKM Martabak Nusantara"]
+edition = "2021"
+
+[lib]
+name = "umkm_martabak_nusantara_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0.5", features = [] }
+
+[dependencies]
+tauri = { version = "2.2.5", features = [] }
+tauri-plugin-dialog = "2.2.0"
+tauri-plugin-fs = "2.2.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
